@@ -14,7 +14,4 @@ This [link](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) ca
 
 2. Ask them if you can come to their room and just watch them while they are doing their daily tasks. Just keep quiet and watch them without disturbing in any of their activities.
 
-3.
-
-
-4.
+3. Ask people to give their passwords so that you can read their messages and emails, will not use for any bad purpose but just read it as reading news and stories. Later, ask them if they haven't anything illegal or bad then why are they fearing and not giving the password?

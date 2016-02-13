@@ -19,4 +19,19 @@ This can be used for a lot of purposes.
 
 2. Ask them if you can come to their room and just watch them while they are doing their daily tasks. Just keep quiet and watch them without disturbing in any of their activities.
 
-3. Ask people to give their passwords so that you can read their messages and emails, will not use for any bad purpose but just read it as reading news and stories. Later, ask them if they haven't anything illegal or bad then why are they fearing and not giving the password?
+3. Ask people to give their passwords so that you can read their messages and emails, will not use for any bad purpose but just read it as reading news and stories. Later, ask them if they haven't anything illegal or bad then why are they fearing and not giving the password? 
+
+4. We will update the list, help us with ideas you can come up with. The longer the list, the better it is.
+
+
+### Some Steps/Methods that can be used
+
+1. **Survey Form**: A survey form will be handed to all the participants (online/offline). After the campaign is over, the same survey form will be handed to them and the difference will be analyzed. It would be even better if we can visualize it as a whole and if possible for individual people too.
+
+2. **User Stories**: If someone is aware of Privacy then we can ask him to tell his story about how/why is he aware about privacy. And also if someone doesn't care at all about Privacy then listen to his story and analyze why he doesn't care at all about his privacy.
+
+3. **Individual Behaviour Change**: Change comes from within.
+
+4. Will be added updated. Again, your feedbacks are highly appreciated.
+
+
